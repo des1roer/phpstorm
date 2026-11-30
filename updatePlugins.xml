@@ -317,7 +317,170 @@
     &lt;li&gt;&lt;a href="https://github.com/Haehnchen"&gt;Daniel Espendiller&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</description>
   </plugin>
+  <plugin id="fr.adrienbrault.idea.symfony2plugin" url="https://raw.githubusercontent.com/des1roer/phpstorm/main/Symfony_Plugin-2026.2.316.zip" version="2026.2.316">
+    <idea-version since-build="262" until-build="299.*" />
+    <name>Symfony Plugin</name>
+    <description>&lt;p&gt;Support for Symfony framework / components.&lt;/p&gt;
+
+&lt;br/&gt;
+
+&lt;a href="https://espend.de/phpstorm/plugin/symfony"&gt;Project Page / Documentation&lt;/a&gt; | &lt;a href="https://www.paypal.me/DanielEspendiller"&gt;Donate&lt;/a&gt; | &lt;a href="https://plugins.jetbrains.com/plugin/7219-symfony-support/pricing"&gt;Buy License&lt;/a&gt;
+
+&lt;h2&gt;Freemium&lt;/h2&gt;
+&lt;ul&gt;
+    &lt;li&gt;All features which are inside &lt;a href="https://github.com/Haehnchen/idea-php-symfony2-plugin"&gt;GitHub&lt;/a&gt; are free to use, unless there is reason (e.g. Supporting old Symfony Version, ...)&lt;/li&gt;
+    &lt;li&gt;Non-free features are flagged with &lt;em&gt;[paid]&lt;/em&gt; inside &lt;a href="https://espend.de/phpstorm/plugin/symfony"&gt;Documentation&lt;/a&gt; and inside the &lt;a href="https://github.com/Haehnchen/idea-php-symfony2-plugin/blob/master/CHANGELOG.md"&gt;CHANGELOG&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;There is ~15min grace period after project open where all features are available&lt;/li&gt;
+    &lt;li&gt;A license must be activated via PhpStorm / Intellij: use menu "Help -&gt; Register" or use "Search Everywhere" by searching for "Manage License..." action&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;i&gt;A license can be bought at &lt;a href="https://www.jetbrains.com/shop/quote?item=C%3AN%3APSYMFONYPLUGIN%3AY"&gt;JetBrains Marketplace&lt;/a&gt;. Free Discount Code generator for open source contributions are planned.&lt;/i&gt;
+
+&lt;h2&gt;Install&lt;/h2&gt;
+
+&lt;ul&gt;
+    &lt;li&gt;Activate plugin per project in "File -&gt; PHP -&gt; Symfony" or use auto configuration notification&lt;/li&gt;
+    &lt;li&gt;(Required) Install &lt;a href="https://plugins.jetbrains.com/plugin/7320"&gt;PHP Annotations&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;(Optional) Configure a default project connection in "Remote Hosts Access / Remote Hosts" to enable support for remote files in plugin settings&lt;/li&gt;
+    &lt;li&gt;(Optional) Ignore Symfony "cache" directory because of duplicate classes "Settings -&gt; Project -&gt; Directories"&lt;/li&gt;
+    &lt;li&gt;(Optional) Install &lt;a href="https://plugins.jetbrains.com/plugin/8133"&gt;PHP Toolbox&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;(Optional) For &lt;b&gt;XLIFF translations&lt;/b&gt; key navigation install &lt;a href="https://plugins.jetbrains.com/plugin/13673"&gt;Localization&lt;/a&gt; or add "*.xlf" / "*.xliff" to XML "Editor" -&gt; "File Types"&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;AI / MCP Integration&lt;/h2&gt;
+&lt;p&gt;This plugin extends &lt;b&gt;IntelliJ/PhpStorm built-in MCP server&lt;/b&gt; enabling intelligent code assistance with Symfony project context.&lt;/p&gt;
+
+&lt;p&gt;&lt;b&gt;Setup:&lt;/b&gt;&lt;/p&gt;
+&lt;ol&gt;
+    &lt;li&gt;Enable the built-in MCP server in IntelliJ/PhpStorm: &lt;b&gt;Settings → Tools → Model Context Protocol → Enable MCP Server&lt;/b&gt;&lt;/li&gt;
+    &lt;li&gt;Configure your AI assistant (e.g., Claude Code) to connect to the IntelliJ MCP server&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;h2&gt;Features&lt;/h2&gt;
+
+&lt;h3&gt;Dependency Injection Container&lt;/h3&gt;
+&lt;ul&gt;
+    &lt;li&gt;References for services in ContainerInterface::get()&lt;/li&gt;
+    &lt;li&gt;Detect ContainerInterface::get() result type&lt;/li&gt;
+    &lt;li&gt;References for services, tags, events, methods, ... inside yaml, xml and php&lt;/li&gt;
+    &lt;li&gt;Indexer to provide live editing without a compiled container&lt;/li&gt;
+    &lt;li&gt;Tagged class indexer&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;Doctrine&lt;/h3&gt;
+&lt;ul&gt;
+    &lt;li&gt;ORM QueryBuilder support, including chaining and nested methods&lt;/li&gt;
+    &lt;li&gt;References and TypeProvider for doctrine getRepository&lt;/li&gt;
+    &lt;li&gt;TypeProvider for EntityRepository::find/findOneBy/findAll/findBy&lt;/li&gt;
+    &lt;li&gt;Field and relations resolving and annotation and yaml&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;Templates/Twig&lt;/h3&gt;
+&lt;ul&gt;
+    &lt;li&gt;Template names in all file references&lt;/li&gt;
+    &lt;li&gt;Provide Template implements and extends goto on linemarker &lt;/li&gt;
+    &lt;li&gt;Assets file references like javascript, stylesheets and more&lt;/li&gt;
+    &lt;li&gt;Support @Template annotations&lt;/li&gt;
+    &lt;li&gt;Trans and transchoice support with annotator, quickquick and translation extraction action&lt;/li&gt;
+    &lt;li&gt;References for block names (completion back since PhpStorm8)&lt;/li&gt;
+    &lt;li&gt;Variable TypeProvider similar to php with several scopes and providers like docblocks, controller, actions, template inclusion, ...&lt;/li&gt;
+    &lt;li&gt;Macro implements goto on linemarker&lt;/li&gt;
+    &lt;li&gt;Filter, Function, Macro and Extension support&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;Forms&lt;/h3&gt;
+&lt;ul&gt;
+    &lt;li&gt;References for form types&lt;/li&gt;
+    &lt;li&gt;Form field name references on data_class&lt;/li&gt;
+    &lt;li&gt;References for form options, extension, ...&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;Routing&lt;/h3&gt;
+&lt;ul&gt;
+    &lt;li&gt;References for UrlGenerator::generate() related calls&lt;/li&gt;
+    &lt;li&gt;Autocomplete route name in twig templates&lt;/li&gt;
+    &lt;li&gt;Go to for routing name methods&lt;/li&gt;
+    &lt;li&gt;CodeFolding to display real route uri instead of its name&lt;/li&gt;
+    &lt;li&gt;Route parameter completion&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;Other&lt;/h3&gt;
+&lt;ul&gt;
+    &lt;li&gt;Annotator which notice unknown route, template, service, assets, ...&lt;/li&gt;
+    &lt;li&gt;Several stub indexer to provide some live generation provider in replacement for compiled container&lt;/li&gt;
+    &lt;li&gt;Linemarker and "Related File" to provide possible goto targets and controller action&lt;/li&gt;
+    &lt;li&gt;Search Everywhere support and custom search for only Symfony related Symbols "Navigate &gt; Symfony Symbol"&lt;/li&gt;
+    &lt;li&gt;Bridge for &lt;a href="https://plugins.jetbrains.com/plugin/7320"&gt;PHP Annotations&lt;/a&gt; to support annotation related stuff&lt;/li&gt;
+    &lt;li&gt;Dotenv and Docker environments variable extraction for DIC parameter&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;Related Plugins&lt;/h2&gt;
+&lt;ul&gt;
+    &lt;li&gt;&lt;a href="https://plugins.jetbrains.com/plugin/7320"&gt;PHP Annotations&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://plugins.jetbrains.com/plugin/13673"&gt;Localization&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://plugins.jetbrains.com/plugin/7487"&gt;Drupal Symfony Bridge&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://plugins.jetbrains.com/plugin/7532"&gt;Laravel Plugin&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://plugins.jetbrains.com/plugin/7410"&gt;Shopware Plugin&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://plugins.jetbrains.com/plugin/8133"&gt;PHP Toolbox&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;&lt;a href="https://github.com/Haehnchen/idea-php-symfony2-plugin/contributors"&gt;Contributors&lt;/a&gt;&lt;/h2&gt;
+&lt;ul&gt;
+    &lt;li&gt;&lt;a href="https://github.com/Haehnchen"&gt;Daniel Espendiller&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+  </plugin>
   <plugin id="com.intellij.air" url="https://raw.githubusercontent.com/des1roer/phpstorm/main/air-plugin-263.7307.291-windows-x86_64.zip" version="263.7307.291-windows-x86_64">
+    <idea-version since-build="263.7307" until-build="263.*" />
+    <name>Air</name>
+    <description>&lt;p&gt;&lt;b&gt;Air: Agentic development in JetBrains IDEs (EAP)&lt;/b&gt;&lt;/p&gt;
+
+    &lt;p&gt;Run several coding agents in parallel from your JetBrains IDE. Bring the agents and subscriptions you already use, follow their progress, and review their changes alongside your code.&lt;/p&gt;
+
+    &lt;p&gt;Air connects your IDE to your agents. It ships with no agents installed.&lt;/p&gt;
+
+    &lt;h3&gt;Bring your existing agents&lt;/h3&gt;
+    &lt;p&gt;Use your existing provider subscriptions where supported, or connect JetBrains AI. You do not need a JetBrains AI subscription to use supported third-party agents.&lt;/p&gt;
+    &lt;ul&gt;
+      &lt;li&gt;Connect Codex, GitHub Copilot, Claude Agent, Junie, and other ACP-compatible agents.&lt;/li&gt;
+      &lt;li&gt;Bring agents already installed on your machine into the IDE. Air detects them for you.&lt;/li&gt;
+      &lt;li&gt;Run Claude Code with your Claude subscription in Air's terminal as a full-screen editor tab.&lt;/li&gt;
+    &lt;/ul&gt;
+
+    &lt;h3&gt;IDE intelligence for you and your agents&lt;/h3&gt;
+    &lt;p&gt;Review agent work with the IDE's diffs, navigation, and inspections. Run and validate the code before you accept it.&lt;/p&gt;
+    &lt;p&gt;Supported agents benefit from built-in IDE skills and tools for debugging, performance profiling, database exploration, and semantic code search. This access can improve results and reduce token use for some tasks.&lt;/p&gt;
+
+    &lt;h3&gt;Built for parallel work&lt;/h3&gt;
+    &lt;p&gt;Keep sessions across projects in one place, so you can see what needs your attention and step in when needed.&lt;/p&gt;
+    &lt;ul&gt;
+      &lt;li&gt;Track activity, unread updates, changed files, and the cost of each session.&lt;/li&gt;
+      &lt;li&gt;Open sessions as editor tabs alongside your code. Use an agent's terminal interface or a graphical chat.&lt;/li&gt;
+      &lt;li&gt;Double-tap Ctrl to open a prompt window. Press Cmd+2 or Alt+2 to start a session with your current context attached.&lt;/li&gt;
+      &lt;li&gt;Keep parallel tasks separate with temporary Git worktrees. Review changes and commits, then cherry-pick the results into your main project.&lt;/li&gt;
+      &lt;li&gt;Run long tasks in the cloud and keep them running after you close your laptop. Cloud runs currently require an organization with JetBrains AI seats.&lt;/li&gt;
+    &lt;/ul&gt;
+
+    &lt;h3&gt;Try it for free&lt;/h3&gt;
+    &lt;p&gt;Try Air in IDEs with free AI, using Junie Lite, a model in Junie agent that uses a cost-efficient model for everyday tasks. Sign in with your JetBrains Account to use it at no charge. This is a temporary offer.*&lt;/p&gt;
+
+    &lt;h3&gt;You stay in control&lt;/h3&gt;
+    &lt;p&gt;You choose which agents to connect. With a third-party subscription, your data goes directly to that provider under your existing agreement. The JetBrains AI Terms of Service apply when you use JetBrains AI.&lt;/p&gt;
+    &lt;p&gt;You can disable the Air plugin at any time.&lt;/p&gt;
+
+    &lt;h3&gt;Get started&lt;/h3&gt;
+    &lt;ol&gt;
+      &lt;li&gt;Install Air from Marketplace, or use the 2026.3 EAP builds of JetBrains IDEs.&lt;/li&gt;
+      &lt;li&gt;Connect an agent through your existing subscription, or sign in to JetBrains AI.&lt;/li&gt;
+      &lt;li&gt;Press Cmd+2 or Alt+2 to start your first session.&lt;/li&gt;
+    &lt;/ol&gt;
+
+    &lt;p&gt;Installing Air through the notification in AI Assistant disables AI Assistant. You can enable it again in &lt;b&gt;Settings | Plugins&lt;/b&gt;. AI Assistant remains available and supported as a separate plugin.&lt;/p&gt;
+
+    &lt;p&gt;Air is in early access. Try it on a real task and share your feedback on &lt;a href="https://youtrack.jetbrains.com/issues/IJAI"&gt;YouTrack&lt;/a&gt;.&lt;/p&gt;
+
+    &lt;p&gt;&lt;small&gt;*Free access applies to Junie Lite after you sign in with your JetBrains Account. Terms and available models may change.&lt;/small&gt;&lt;/p&gt;</description>
+  </plugin>
+  <plugin id="com.intellij.air" url="https://raw.githubusercontent.com/des1roer/phpstorm/main/air-plugin-263.7307.366-windows-x86_64.zip" version="263.7307.366-windows-x86_64">
     <idea-version since-build="263.7307" until-build="263.*" />
     <name>Air</name>
     <description>&lt;p&gt;&lt;b&gt;Air: Agentic development in JetBrains IDEs (EAP)&lt;/b&gt;&lt;/p&gt;
@@ -393,6 +556,41 @@ for the latest information and troubleshooting tips.&lt;/p&gt;
 
 &lt;p&gt;&lt;br/&gt;&lt;br/&gt;&lt;br/&gt;&lt;/p&gt;</description>
   </plugin>
+  <plugin id="Docker" url="https://raw.githubusercontent.com/des1roer/phpstorm/main/clouds-docker-impl-252.28539.168.zip" version="252.28539.168">
+    <idea-version since-build="252.28539" until-build="252.*" />
+    <name>Docker</name>
+    <description>&lt;p&gt;Imagine being able to package your entire application with all its code, libraries, and dependencies into a single, portable unit that runs consistently in any environment. That's the benefit offered by the &lt;a href="https://www.jetbrains.com/help/idea/docker.html"&gt;Docker Plugin&lt;/a&gt; for your JetBrains IDE. The plugin also provides official support for Podman, giving you the flexibility to choose the container engine that best suits your needs.&lt;/p&gt;
+
+    &lt;h3&gt;What is Docker?&lt;/h3&gt;
+    &lt;p&gt;Docker is like a shipping container for your code. It wraps everything your application needs into a neat package called a "container" that works the same way on any computer. No more "but it works on my machine" problems!&lt;/p&gt;
+
+    &lt;h3&gt;What Can You Do With Our Docker Plugin?&lt;/h3&gt;
+    &lt;ul&gt;
+      &lt;li&gt;&lt;b&gt;Build and Run Containers With a Click&lt;/b&gt; — Create and manage &lt;a href="https://www.jetbrains.com/help/idea/docker-images.html"&gt;Docker Images&lt;/a&gt; and &lt;a href="https://www.jetbrains.com/help/idea/docker-containers.html"&gt;Containers&lt;/a&gt; right from your IDE—no command line needed!&lt;/li&gt;
+      &lt;li&gt;&lt;b&gt;See Everything in One Place&lt;/b&gt; — View all your containers, images, networks, and volumes in a clean, organized interface.&lt;/li&gt;
+      &lt;li&gt;&lt;b&gt;Create Multi-Container Apps Easily&lt;/b&gt; - Manage complex &lt;a href="https://www.jetbrains.com/help/idea/docker-compose.html"&gt;Docker Compose&lt;/a&gt; projects with powerful editing tools and visual feedback.&lt;/li&gt;
+      &lt;li&gt;&lt;b&gt;Smart Editing for Docker Files&lt;/b&gt; — Write Dockerfiles with syntax highlighting, code completion, and validation that catches mistakes before they cause problems.&lt;/li&gt;
+      &lt;li&gt;&lt;b&gt;Test in Containers, Debug Like Local&lt;/b&gt; - Run and debug your applications in containers that match your production environment, but with the convenience of local development.&lt;/li&gt;
+      &lt;li&gt;&lt;b&gt;Watch Your Containers in Action&lt;/b&gt; — Monitor logs, check performance, and connect to running containers with an integrated terminal.&lt;/li&gt;
+      &lt;li&gt;&lt;b&gt;Choose Your Container Engine&lt;/b&gt; — Work with Docker or &lt;a href="https://www.jetbrains.com/help/idea/podman.html"&gt;Podman&lt;/a&gt; (an alternative container engine) based on your preference.&lt;/li&gt;
+    &lt;/ul&gt;
+
+    &lt;h3&gt;Why Use Containers?&lt;/h3&gt;
+    &lt;ul&gt;
+      &lt;li&gt;&lt;b&gt;Consistent Environments&lt;/b&gt; — Your application runs the same way in development, testing, and production.&lt;/li&gt;
+      &lt;li&gt;&lt;b&gt;Faster Onboarding&lt;/b&gt; — New team members can start coding in minutes instead of spending days setting up their environment.&lt;/li&gt;
+      &lt;li&gt;&lt;b&gt;Isolated Testing&lt;/b&gt; — Test your changes in a container that won't affect your main system.&lt;/li&gt;
+      &lt;li&gt;&lt;b&gt;Easy Deployment&lt;/b&gt; — Package once, deploy anywhere—from your laptop to the cloud.&lt;/li&gt;
+      &lt;li&gt;&lt;b&gt;Reproducible Environment&lt;/b&gt; — Develop in a consistent, reproducible environment that matches your production setup.&lt;/li&gt;
+      &lt;li&gt;&lt;b&gt;Pre-configured Environments&lt;/b&gt; — Quickly onboard new team members with pre-configured development environments.&lt;/li&gt;
+      &lt;li&gt;&lt;b&gt;Isolation&lt;/b&gt; — Isolate project dependencies and tools without affecting your local machine.&lt;/li&gt;
+    &lt;/ul&gt;
+
+    &lt;h3&gt;Getting Started&lt;/h3&gt;
+    &lt;p&gt;To configure the Docker connection, open &lt;b&gt;Settings | Build, Execution, Deployment | Docker&lt;/b&gt;.&lt;/p&gt;
+
+    &lt;p&gt;Learn more in our &lt;a href="https://www.jetbrains.com/help/idea/docker.html"&gt;comprehensive documentation&lt;/a&gt;.&lt;/p&gt;</description>
+  </plugin>
   <plugin id="Docker" url="https://raw.githubusercontent.com/des1roer/phpstorm/main/clouds-docker-impl-263.7307.215.zip" version="263.7307.215">
     <idea-version since-build="263.7307" until-build="263.*" />
     <name>Docker</name>
@@ -427,6 +625,72 @@ for the latest information and troubleshooting tips.&lt;/p&gt;
     &lt;p&gt;To configure the Docker connection, open &lt;b&gt;Settings | Build, Execution, Deployment | Docker&lt;/b&gt;.&lt;/p&gt;
 
     &lt;p&gt;Learn more in our &lt;a href="https://www.jetbrains.com/help/idea/docker.html"&gt;comprehensive documentation&lt;/a&gt;.&lt;/p&gt;</description>
+  </plugin>
+  <plugin id="com.intellij.kubernetes" url="https://raw.githubusercontent.com/des1roer/phpstorm/main/clouds-kubernetes-252.28539.170.zip" version="252.28539.170">
+    <idea-version since-build="252.28539" until-build="252.*" />
+    <name>Kubernetes</name>
+    <description>&lt;p&gt;Provides advanced editor and runtime support for &lt;a href="https://kubernetes.io"&gt;Kubernetes&lt;/a&gt;.&lt;/p&gt;
+
+    &lt;p&gt;Features:&lt;/p&gt;
+    &lt;h3&gt;Cluster interaction&lt;/h3&gt;
+    &lt;ul&gt;
+      &lt;li&gt;Browsing cluster objects, extracting and editing their configurations, describing them&lt;/li&gt;
+      &lt;li&gt;Viewing events&lt;/li&gt;
+      &lt;li&gt;Cluster-Level Kubernetes log streaming and analysis with Pattern Matching&lt;/li&gt;
+      &lt;li&gt;Attaching pod console&lt;/li&gt;
+      &lt;li&gt;Running shell in pod&lt;/li&gt;
+      &lt;li&gt;Forwarding ports to pod&lt;/li&gt;
+      &lt;li&gt;Applying resource YAML configurations from the editor&lt;/li&gt;
+      &lt;li&gt;Deleting resources from cluster&lt;/li&gt;
+      &lt;li&gt;Completion of ConfigMap/Secret entries from the cluster&lt;/li&gt;
+      &lt;li&gt;Configuring path to &lt;code&gt;kubectl&lt;/code&gt;&lt;/li&gt;
+      &lt;li&gt;Configuring custom kubeconfig files globally and per project&lt;/li&gt;
+      &lt;li&gt;Switching contexts and namespaces&lt;/li&gt;
+      &lt;li&gt;Using API schema (including CRD) from the active cluster for editing resource manifests&lt;/li&gt;
+    &lt;/ul&gt;
+    &lt;h3&gt;Editing resource configurations (API 1.16 – 1.31)&lt;/h3&gt;
+    &lt;h3&gt;Rich YAML support&lt;/h3&gt;
+    &lt;ul&gt;
+      &lt;li&gt;Auto-completion of keys/values/resource kinds/API versions&lt;/li&gt;
+      &lt;li&gt;"Deep" key auto-completion: invoke Smart Completion when you type -- matching keys from all levels below will be offered&lt;/li&gt;
+      &lt;li&gt;Quick documentation&lt;/li&gt;
+      &lt;li&gt;Detection of invalid/missing/duplicated keys&lt;/li&gt;
+      &lt;li&gt;Detection of non-editable (read only) keys and resources&lt;/li&gt;
+      &lt;li&gt;Detection of deprecated keys and resources&lt;/li&gt;
+      &lt;li&gt;Completion/navigation/find usages/rename of Kubernetes meta-information labels&lt;/li&gt;
+      &lt;li&gt;Completion/navigation/find usages/rename of ConfigMap/Secret entries&lt;/li&gt;
+      &lt;li&gt;Quick jump to matching selector targets and back&lt;/li&gt;
+      &lt;li&gt;Docker image completion (powered by JetBrains Docker plugin)&lt;/li&gt;
+      &lt;li&gt;Enhancements for original Kubernetes model (enums instead of plain strings where applicable)&lt;/li&gt;
+    &lt;/ul&gt;
+    &lt;h3&gt;Support for editing Helm templates&lt;/h3&gt;
+    &lt;ul&gt;
+      &lt;li&gt;Helm 2.x/3.x file structure/schema support&lt;/li&gt;
+      &lt;li&gt;Go Template syntax support (powered by JetBrains Go Template plugin)&lt;/li&gt;
+      &lt;li&gt;Object values auto-completion/navigation/rename/inspections&lt;/li&gt;
+      &lt;li&gt;Named templates auto-completion/navigation/rename/inspections&lt;/li&gt;
+      &lt;li&gt;Dependency name/version/repository auto-completion&lt;/li&gt;
+      &lt;li&gt;Template result preview&lt;/li&gt;
+      &lt;li&gt;External tgz dependencies content browsing in the project tree&lt;/li&gt;
+      &lt;li&gt;Limited editor support for Werf (https://werf.io) templates and werf.yaml&lt;/li&gt;
+      &lt;li&gt;Quick documentation&lt;/li&gt;
+      &lt;li&gt;validation of values.yaml by values.schema.json (powered by JetBrains JSON plugin)&lt;/li&gt;
+      &lt;li&gt;Useful actions: lint, update dependencies, create chart, create dependency, add repository, convert dependencies from Helm 2.x format to Helm 3.x&lt;/li&gt;
+    &lt;/ul&gt;
+    &lt;h3&gt;Editor support for Kustomize configurations (kustomization.yaml)&lt;/h3&gt;
+    &lt;ul&gt;
+      &lt;li&gt;Fields completion/validation&lt;/li&gt;
+      &lt;li&gt;Local file path completion/validation&lt;/li&gt;
+      &lt;li&gt;Quick documentation&lt;/li&gt;
+      &lt;li&gt;Kustomize version selection (kubectl embedded, standalone)&lt;/li&gt;
+      &lt;li&gt;Kustomize 3.x inline patches editing support (experimental)&lt;/li&gt;
+    &lt;/ul&gt;
+    &lt;h3&gt;Custom resource definition (CRD) support&lt;/h3&gt;
+    Custom resources can be validated by providing complementary OpenAPI 2.0
+    files with CRD schemas and/or CRD resource definitions (YAML) (limited support).
+    &lt;h3&gt;Debugging in Kubernetes with Telepresence&lt;/h3&gt;
+    Remote Debug in Kubernetes using familiar tools on the local machine,
+    by intercepting traffic in the cluster.</description>
   </plugin>
   <plugin id="com.intellij.kubernetes" url="https://raw.githubusercontent.com/des1roer/phpstorm/main/clouds-kubernetes-263.7307.240.zip" version="263.7307.240">
     <idea-version since-build="263.7307" until-build="263.*" />
@@ -570,6 +834,25 @@ in configuration. Reduce errors and accelerate your pipeline development.&lt;/p&
 
 &lt;ul&gt;&lt;li&gt;&lt;strong&gt;Installation&lt;/strong&gt;: Download the plugin from JetBrains Marketplace&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Usage&lt;/strong&gt;: Enjoy autocomplete, syntax highlighting, and much more with GitLab CI YAML files.&lt;/li&gt;&lt;/ul&gt;</description>
   </plugin>
+  <plugin id="com.github.deeepamin.gitlabciaid" url="https://raw.githubusercontent.com/des1roer/phpstorm/main/gitlab-ci-aid-2.3.0.zip" version="2.3.0">
+    <idea-version since-build="261" />
+    <name>CI Aid for GitLab</name>
+    <description>&lt;p&gt;Do you frequently work with GitLab CI Yaml files in Intellij and find yourself constantly using &lt;code&gt;Shift Shift&lt;/code&gt; to search 
+for stages, script files or included files? CI Aid for GitLab to the rescue. With this plugin, enjoy automatic &lt;a href="https://gitlab.com"&gt;GitLab&lt;/a&gt;™ schema 
+provision, navigation across elements, stage/job autocompletion, and prominent error notifications when issues are detected 
+in configuration. Reduce errors and accelerate your pipeline development.&lt;/p&gt;
+
+&lt;p&gt;GITLAB is a trademark of GitLab Inc. in the United States and other countries and regions. This plugin is not affiliated, endorsed, sponsored, or approved with or by GitLab Inc.&lt;/p&gt;
+
+&lt;h2&gt;Features&lt;/h2&gt;
+
+&lt;ul&gt;&lt;li&gt;Autocomplete &amp;amp; Syntax Highlighting: Write GitLab CI YAML files with confidence. Autocompletion suggestions and multi 
+  level syntax highlighting will make your code easy to navigate and work with.&lt;/li&gt;&lt;li&gt;Local Path Resolution: Effortless navigation with one-click access to scripts, included files, job needs and more.&lt;/li&gt;&lt;li&gt;Remote Includes Caching: Ability to cache remote includes e.g., components, templates etc. to seamlessly work with remote files as local files &lt;/li&gt;&lt;li&gt;Errors and Quick fix: IDE integrated inspections for undefined needs, missing scripts/includes and quick fix to create files on the fly&lt;/li&gt;&lt;li&gt;Script Language Injection: Injection of shell language in script blocks for .sh autocompletes, suggestions and shortcuts&lt;/li&gt;&lt;li&gt;Schema Support: Auto detection of GitLab CI YAML and auto schema configuration, with descriptions, errors and suggestions for GitLab known keywords &lt;/li&gt;&lt;/ul&gt;
+
+&lt;h2&gt;Getting Started&lt;/h2&gt;
+
+&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Installation&lt;/strong&gt;: Download the plugin from JetBrains Marketplace&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Usage&lt;/strong&gt;: Enjoy autocomplete, syntax highlighting, and much more with GitLab CI YAML files.&lt;/li&gt;&lt;/ul&gt;</description>
+  </plugin>
   <plugin id="com.github.idea-claude-code-gui" url="https://raw.githubusercontent.com/des1roer/phpstorm/main/idea-claude-code-gui-0.5.9.zip" version="0.5.9">
     <idea-version since-build="233" until-build="263.*" />
     <name>CC GUI (Claude, Codex and More)</name>
@@ -687,6 +970,64 @@ in configuration. Reduce errors and accelerate your pipeline development.&lt;/p&
         &lt;p&gt;&lt;em&gt;Keywords: CCGUI, CC-GUI, Claude, Claude Code, Codex, OpenAI Codex, OpenCode, Gemini, Kimi, Grok, PI CLI, OMP, DeepSeek, Code Generation, AI Coding, AI Coding Assistant&lt;/em&gt;&lt;/p&gt;</description>
   </plugin>
   <plugin id="com.github.idea-claude-code-gui" url="https://raw.githubusercontent.com/des1roer/phpstorm/main/idea-claude-code-gui-0.6.6-fix1.zip" version="0.6.6-fix1">
+    <idea-version since-build="233" until-build="263.*" />
+    <name>CC GUI (Claude, Codex and More)</name>
+    <description>&lt;h2&gt;Multi-engine GUI for Claude Code, Codex, OpenCode &amp; more - MIT 100% Open Source&lt;/h2&gt;
+        &lt;h2&gt;Claude Code / Codex / OpenCode 等多引擎GUI MIT 100%开源产品&lt;/h2&gt;
+        &lt;p&gt;支持的 CLI / Supported CLIs:&lt;/p&gt;
+        &lt;ul&gt;
+            &lt;li&gt;&lt;strong&gt;Claude Code&lt;/strong&gt; Anthropic 官方 AI 编程助手（支持 Opus 4.6 等多模型）&lt;/li&gt;
+            &lt;li&gt;&lt;strong&gt;OpenAI Codex&lt;/strong&gt; - OpenAI 强大的代码生成引擎&lt;/li&gt;
+            &lt;li&gt;&lt;strong&gt;Grok CLI&lt;/strong&gt; - xAI 的 Grok 命令行编程助手&lt;/li&gt;
+            &lt;li&gt;&lt;strong&gt;Kimi CLI&lt;/strong&gt; - 月之暗面 Kimi 编程助手&lt;/li&gt;
+            &lt;li&gt;&lt;strong&gt;OpenCode&lt;/strong&gt; - 开源多模型 AI 编程终端&lt;/li&gt;
+            &lt;li&gt;&lt;strong&gt;PI CLI&lt;/strong&gt; - PI 命令行编程助手&lt;/li&gt;
+            &lt;li&gt;&lt;strong&gt;OMP CLI&lt;/strong&gt; - OMP 命令行编程助手&lt;/li&gt;
+            &lt;li&gt;&lt;strong&gt;DeepSeek Harness&lt;/strong&gt; - DeepSeek 命令行编程 Harness&lt;/li&gt;
+        &lt;/ul&gt;
+
+        &lt;p&gt;&lt;strong&gt;Connection &amp;amp; proxy disclosure / 连接与代理说明：&lt;/strong&gt;&lt;/p&gt;
+        &lt;ul&gt;
+            &lt;li&gt;By default, requests are sent &lt;strong&gt;directly&lt;/strong&gt; to the official Anthropic API (or OpenAI API for Codex).&lt;/li&gt;
+            &lt;li&gt;Users may optionally configure a third-party or proxy endpoint in &lt;em&gt;Provider Settings&lt;/em&gt;. When a non-official base URL is set, the plugin UI clearly labels the request route as proxied &lt;strong&gt;before&lt;/strong&gt; it is used.&lt;/li&gt;
+            &lt;li&gt;Users can freely switch between direct and proxy modes at any time in the provider settings.&lt;/li&gt;
+            &lt;li&gt;Only when users explicitly enable &lt;em&gt;Local settings.json&lt;/em&gt; or &lt;em&gt;CLI Login&lt;/em&gt; mode, the plugin may honor network proxy variables from &lt;code&gt;~/.claude/settings.json&lt;/code&gt; (e.g. &lt;code&gt;HTTP_PROXY&lt;/code&gt;, &lt;code&gt;HTTPS_PROXY&lt;/code&gt;) for API requests. Managed provider presets do not silently inherit these local proxy variables.&lt;/li&gt;
+        &lt;/ul&gt;
+        &lt;p&gt;默认情况下，请求直接发送到 Anthropic（或 OpenAI）官方 API。用户可在供应商设置中选配第三方或代理端点，插件 UI 会在使用前明确标注请求路由方式。用户可随时在直连与代理模式间自由切换。只有当用户显式启用“本地 settings.json”或“CLI Login”模式时，插件才可能继承 &lt;code&gt;~/.claude/settings.json&lt;/code&gt; 中的网络代理变量（如 HTTP_PROXY、HTTPS_PROXY）；普通托管供应商预设不会静默继承这些本地代理变量。&lt;/p&gt;
+
+        &lt;p&gt;&lt;strong&gt;Credential &amp;amp; file-access disclosure / 凭证与文件访问说明：&lt;/strong&gt;&lt;/p&gt;
+        &lt;ul&gt;
+            &lt;li&gt;&lt;strong&gt;No silent credential scanning.&lt;/strong&gt; The plugin never silently scans your disk for API keys or tokens. All credential sources require &lt;strong&gt;explicit user authorization&lt;/strong&gt; via a confirmation dialog in the plugin UI.&lt;/li&gt;
+            &lt;li&gt;&lt;strong&gt;Provider credentials&lt;/strong&gt;: Users enter API keys manually in the provider settings UI, or explicitly authorize reading from &lt;code&gt;~/.claude/settings.json&lt;/code&gt;, or explicitly authorize delegating to the Claude SDK's native OAuth flow (CLI Login). If Claude provider access is revoked or disabled, the plugin does not continue using credentials from &lt;code&gt;~/.claude/settings.json&lt;/code&gt;.&lt;/li&gt;
+            &lt;li&gt;&lt;strong&gt;MCP server configuration&lt;/strong&gt;: When the user opens the MCP settings page, the plugin reads MCP server definitions (server names, commands, arguments) from &lt;code&gt;~/.claude.json&lt;/code&gt;. This file contains &lt;strong&gt;no credentials or tokens&lt;/strong&gt; — only MCP server configuration metadata managed by the Claude CLI.&lt;/li&gt;
+        &lt;/ul&gt;
+        &lt;p&gt;插件不会静默扫描磁盘上的凭证。所有凭证来源均需用户在 UI 中显式授权确认。MCP 服务器配置仅在用户打开 MCP 设置页面时读取，该文件仅含服务器定义，不含任何凭证或令牌。&lt;/p&gt;
+
+        &lt;h2&gt;核心功能&lt;/h2&gt;
+        &lt;ul&gt;
+            &lt;li&gt;&lt;strong&gt;上下文感知助手&lt;/strong&gt;：智能编程助手，支持 @文件引用&lt;/li&gt;
+            &lt;li&gt;&lt;strong&gt;图片支持&lt;/strong&gt;：发送图片可视化描述需求&lt;/li&gt;
+            &lt;li&gt;&lt;strong&gt;Agent 系统&lt;/strong&gt;：内置智能体自动化执行复杂任务&lt;/li&gt;
+            &lt;li&gt;&lt;strong&gt;Skills 命令&lt;/strong&gt;：斜杠命令系统（/init, /review 等）&lt;/li&gt;
+            &lt;li&gt;&lt;strong&gt;MCP 服务器&lt;/strong&gt;：通过 MCP 协议扩展 AI 能力&lt;/li&gt;
+            &lt;li&gt;&lt;strong&gt;代码 DIFF&lt;/strong&gt;：可视化代码对比和文件导航&lt;/li&gt;
+            &lt;li&gt;&lt;strong&gt;对话回退&lt;/strong&gt;：灵活调整对话历史&lt;/li&gt;
+            &lt;li&gt;&lt;strong&gt;会话管理&lt;/strong&gt;：历史记录、收藏、搜索和导出&lt;/li&gt;
+            &lt;li&gt;&lt;strong&gt;主题支持&lt;/strong&gt;：深色/浅色主题，支持 IDE 字体同步&lt;/li&gt;
+            &lt;li&gt;&lt;strong&gt;权限控制&lt;/strong&gt;：完善的安全管理&lt;/li&gt;
+            &lt;li&gt;&lt;strong&gt;供应商管理&lt;/strong&gt;：兼容 cc-switch&lt;/li&gt;
+        &lt;/ul&gt;
+
+        &lt;h2&gt;使用方法&lt;/h2&gt;
+        &lt;ul&gt;
+            &lt;li&gt;从右侧边栏打开 CC GUI 工具窗口&lt;/li&gt;
+            &lt;li&gt;选中代码后使用 &lt;kbd&gt;Ctrl+Alt+K&lt;/kbd&gt;（Win/Linux）或 &lt;kbd&gt;Cmd+Alt+K&lt;/kbd&gt;（Mac）发送给 AI&lt;/li&gt;
+            &lt;li&gt;即时获得 AI 驱动的代码辅助和智能建议&lt;/li&gt;
+        &lt;/ul&gt;
+
+        &lt;p&gt;&lt;em&gt;Keywords: CCGUI, CC-GUI, Claude, Claude Code, Codex, OpenAI Codex, OpenCode, Gemini, Kimi, Grok, PI CLI, OMP, DeepSeek, Code Generation, AI Coding, AI Coding Assistant&lt;/em&gt;&lt;/p&gt;</description>
+  </plugin>
+  <plugin id="com.github.idea-claude-code-gui" url="https://raw.githubusercontent.com/des1roer/phpstorm/main/idea-claude-code-gui-0.6.7.zip" version="0.6.7">
     <idea-version since-build="233" until-build="263.*" />
     <name>CC GUI (Claude, Codex and More)</name>
     <description>&lt;h2&gt;Multi-engine GUI for Claude Code, Codex, OpenCode &amp; more - MIT 100% Open Source&lt;/h2&gt;
@@ -892,6 +1233,76 @@ in configuration. Reduce errors and accelerate your pipeline development.&lt;/p&
     &lt;p&gt;Vulnerability data provided by &lt;a href="https://www.mend.io/?utm_source=JetBrains"&gt;Mend.io&lt;/a&gt; and &lt;a href="https://osv.dev/"&gt;OSV.dev&lt;/a&gt;.&lt;/p&gt;
     &lt;p&gt;Plugin source code © 2024, JetBrains s.r.o..&lt;/p&gt;</description>
   </plugin>
+  <plugin id="org.jetbrains.security.package-checker" url="https://raw.githubusercontent.com/des1roer/phpstorm/main/packageChecker-263.8311.100.zip" version="263.8311.100">
+    <idea-version since-build="263.8311" until-build="263.*" />
+    <name>Package Checker</name>
+    <description>&lt;p&gt;
+      This plugin checks your third-party dependencies for known vulnerabilities.
+      It suggests a safe version, if available, to make your code more secure.
+      It also scans source code for vulnerable API calls to highlight the most critical problems.
+    &lt;/p&gt;
+    &lt;p&gt;The following package managers and build files are supported:&lt;/p&gt;
+    &lt;ul&gt;
+      &lt;li&gt;Amper build system (&lt;code&gt;module.yaml&lt;/code&gt;, &lt;code&gt;module.amper&lt;/code&gt;, &lt;code&gt;project.yaml&lt;/code&gt;, &lt;code&gt;project.amper&lt;/code&gt;, and module template files)&lt;/li&gt;
+      &lt;li&gt;Gradle (&lt;code&gt;build.gradle&lt;/code&gt;, &lt;code&gt;build.gradle.kts&lt;/code&gt;)&lt;/li&gt;
+      &lt;li&gt;Maven (&lt;code&gt;pom.xml&lt;/code&gt;, &lt;code&gt;pom-4.0.0.xml&lt;/code&gt;, &lt;code&gt;pom.*&lt;/code&gt;, &lt;code&gt;*.pom&lt;/code&gt;)&lt;/li&gt;
+      &lt;li&gt;npm, pnpm and Yarn (&lt;code&gt;package.json&lt;/code&gt;)&lt;/li&gt;
+      &lt;li&gt;PyPI (&lt;code&gt;setup.py&lt;/code&gt;, &lt;code&gt;requirements.txt&lt;/code&gt;)&lt;/li&gt;
+      &lt;li&gt;Poetry and Pipenv (&lt;code&gt;pyproject.toml&lt;/code&gt;, &lt;code&gt;Pipfile&lt;/code&gt;)&lt;/li&gt;
+      &lt;li&gt;Go Modules (&lt;code&gt;go.mod&lt;/code&gt;)&lt;/li&gt;
+      &lt;li&gt;Composer (&lt;code&gt;composer.json&lt;/code&gt;)&lt;/li&gt;
+      &lt;li&gt;JPS - JetBrains Project System (&lt;code&gt;*.iml&lt;/code&gt;)&lt;/li&gt;
+      &lt;li&gt;sbt (&lt;code&gt;build.sbt&lt;/code&gt;), provided by the &lt;a href="https://plugins.jetbrains.com/plugin/1347-scala"&gt;Scala plugin&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+    &lt;p&gt;The plugin provides the following security inspections:&lt;/p&gt;
+    &lt;ul&gt;
+        &lt;li&gt;
+          &lt;a href="https://www.jetbrains.com/help/inspectopedia/VulnerableLibrariesLocal.html"&gt;Vulnerable declared dependency&lt;/a&gt;
+          scans packages defined in your code (such as packages added to a supported build file).
+        &lt;/li&gt;
+        &lt;li&gt;
+          &lt;a href="https://www.jetbrains.com/help/inspectopedia/VulnerableLibrariesGlobal.html"&gt;Vulnerable imported dependency&lt;/a&gt;
+          detects packages that are not defined in the source code (such as transitive dependencies).
+        &lt;/li&gt;
+        &lt;li&gt;
+          &lt;a href="https://www.jetbrains.com/help/inspectopedia/VulnerableCodeUsages.html"&gt;Vulnerable API usage&lt;/a&gt;
+          shows vulnerable methods and functions in Java source code (out of the box) and in Kotlin source code (if you have the
+          &lt;a href="https://plugins.jetbrains.com/plugin/6954-kotlin"&gt;Kotlin plugin&lt;/a&gt;
+          installed).
+        &lt;/li&gt;
+        &lt;li&gt;
+          &lt;a href="https://www.jetbrains.com/help/inspectopedia/MaliciousLibrariesLocal.html"&gt;Malicious dependencies&lt;/a&gt;
+          detects malicious NPM and PyPI dependencies in your project to prevent your software from being compromised.
+        &lt;/li&gt;
+    &lt;/ul&gt;
+    &lt;p&gt;
+      Vulnerable API inspections are language-specific and provided as part of the corresponding language plugins:
+      &lt;a href="https://www.jetbrains.com/help/inspectopedia/NpmVulnerableApiCode.html"&gt;JavaScript and TypeScript&lt;/a&gt;,
+      &lt;a href="https://www.jetbrains.com/help/inspectopedia/PyVulnerableApiCodeInspection.html"&gt;Python&lt;/a&gt;,
+      and &lt;a href="https://www.jetbrains.com/help/inspectopedia/GoVulnerableCodeUsages.html"&gt;Go&lt;/a&gt;.
+    &lt;/p&gt;
+    &lt;p&gt;
+      Here is a list of the plugins required to support the related functionality:
+      &lt;a href="https://plugins.jetbrains.com/plugin/13112-gradle"&gt;Gradle&lt;/a&gt;,
+      &lt;a href="https://www.jetbrains.com/help/idea/maven-support.html"&gt;Maven&lt;/a&gt;,
+      &lt;a href="https://plugins.jetbrains.com/plugin/22069-javascript-and-typescript"&gt;JavaScript and TypeScript&lt;/a&gt;,
+      &lt;a href="https://plugins.jetbrains.com/plugin/631-python"&gt;Python&lt;/a&gt;,
+      &lt;a href="https://plugins.jetbrains.com/plugin/9568-go"&gt;Go&lt;/a&gt;,
+      &lt;a href="https://plugins.jetbrains.com/plugin/6610-php"&gt;PHP&lt;/a&gt;,
+      and &lt;a href="https://plugins.jetbrains.com/plugin/1347-scala"&gt;Scala&lt;/a&gt;.
+    &lt;/p&gt;
+    &lt;p&gt;
+      Problems identified by Package Checker are reported on the &lt;i&gt;Problems | Vulnerable Dependencies&lt;/i&gt; tab.
+      The plugin also provides the &lt;i&gt;Analyze | Vulnerable Dependencies&lt;/i&gt; action.
+    &lt;/p&gt;
+    &lt;p&gt;
+      Package Checker doesn't send information about packages to the JetBrains server in cleartext form.
+      It sends only hashed names of packages.
+      We never log or process hashes we don't have in our database, and we don't analyze your proprietary or confidential packages.
+    &lt;/p&gt;
+    &lt;p&gt;Vulnerability data provided by &lt;a href="https://www.mend.io/?utm_source=JetBrains"&gt;Mend.io&lt;/a&gt; and &lt;a href="https://osv.dev/"&gt;OSV.dev&lt;/a&gt;.&lt;/p&gt;
+    &lt;p&gt;Plugin source code © 2024, JetBrains s.r.o..&lt;/p&gt;</description>
+  </plugin>
   <plugin id="com.kalessil.phpStorm.phpInspectionsEA" url="https://raw.githubusercontent.com/des1roer/phpstorm/main/phpinspectionsea-5.3.0.jar" version="5.3.0">
     <idea-version since-build="243" />
     <name>Php Inspections (EA Extended)</name>
@@ -956,6 +1367,36 @@ For Mac shortcuts, see &lt;a href="https://www.jetbrains.com/phpstorm/help/keybo
 &lt;b&gt;A big thank you to our supporters&lt;/b&gt;: &lt;a href="https://pixelandtonic.com/"&gt;Pixel &amp; Tonic &lt;/a&gt; (Bend, USA).
 &lt;br/&gt;</description>
   </plugin>
+  <plugin id="com.kalessil.phpStorm.phpInspectionsEA" url="https://raw.githubusercontent.com/des1roer/phpstorm/main/phpinspectionsea-6.4.1.jar" version="6.4.1">
+    <idea-version since-build="243" />
+    <name>Php Inspections (EA Extended)</name>
+    <description>This free and open-source plugin (&lt;a href="https://github.com/kalessil/phpinspectionsea/issues"&gt;GitHub&lt;/a&gt;) is a code review
+and static code analysis tool for PHP that uses deterministic pattern recognition, data type analysis, and workflow evaluation.&lt;br /&gt;
+&lt;br /&gt;
+It covers:&lt;br /&gt;
+- architecture related issues&lt;br /&gt;
+- weak types control and possible code construct simplifications&lt;br /&gt;
+- performance issues&lt;br /&gt;
+- non-optimal, duplicate and suspicious "if" conditions&lt;br /&gt;
+- validation of magic methods usage&lt;br /&gt;
+- regular expressions&lt;br /&gt;
+- compatibility issues&lt;br /&gt;
+- variety of time-consuming bugs&lt;br /&gt;
+- PHPUnit API usage&lt;br /&gt;
+- security issues&lt;br /&gt;
+&lt;br /&gt;
+The enhanced commercial version, &lt;a href="https://plugins.jetbrains.com/plugin/16935-php-inspections-ea-ultimate-"&gt;Php Inspections (EA Ultimate)&lt;/a&gt;, provides additional and improved inspections.
+If you find the free version valuable, sharing a plugin review or upgrading to the commercial version helps support ongoing plugin development.
+&lt;br /&gt;
+&lt;br /&gt;
+For Mac shortcuts, see &lt;a href="https://www.jetbrains.com/phpstorm/help/keyboard-shortcuts-and-mouse-reference.html"&gt;this reference card&lt;/a&gt;. Windows/Linux ones are:&lt;br /&gt;
+&lt;b&gt;Alt + Shift + I&lt;/b&gt; to &lt;b&gt;inspect current file&lt;/b&gt; with current profile&lt;br /&gt;
+&lt;b&gt;Ctrl + Alt + Shift + I&lt;/b&gt; to &lt;b&gt;run inspection by name&lt;/b&gt;&lt;br /&gt;
+&lt;b&gt;Ctrl + Shift + F4&lt;/b&gt; to &lt;b&gt;close results&lt;/b&gt; of inspection.&lt;br /&gt;
+&lt;br /&gt;
+&lt;b&gt;A big thank you to our supporters&lt;/b&gt;: &lt;a href="https://pixelandtonic.com/"&gt;Pixel &amp; Tonic &lt;/a&gt; (Bend, USA).
+&lt;br/&gt;</description>
+  </plugin>
   <plugin id="PlantUML integration" url="https://raw.githubusercontent.com/des1roer/phpstorm/main/plantuml4idea-7.15.0-IJ2023.2.zip" version="7.15.0-IJ2023.2">
     <idea-version since-build="232.6734" />
     <name>plantuml4idea</name>
@@ -963,6 +1404,18 @@ For Mac shortcuts, see &lt;a href="https://www.jetbrains.com/phpstorm/help/keybo
   </plugin>
   <plugin id="com.intellij.platform.daemon" url="https://raw.githubusercontent.com/des1roer/phpstorm/main/platform-daemon-plugin-263.7307.278-windows-x86_64.zip" version="263.7307.278-windows-x86_64">
     <idea-version since-build="263.7307" until-build="263.*" />
+    <name>JetBrains OS Integration</name>
+    <description>Provides operating system integration and &lt;i&gt;jetbrains://&lt;/i&gt; protocol handler support, enabling interaction between your IDE and
+    external developer productivity tools.</description>
+  </plugin>
+  <plugin id="com.intellij.platform.daemon" url="https://raw.githubusercontent.com/des1roer/phpstorm/main/platform-daemon-plugin-263.7307.358-windows-x86_64.zip" version="263.7307.358-windows-x86_64">
+    <idea-version since-build="263.7307" until-build="263.*" />
+    <name>JetBrains OS Integration</name>
+    <description>Provides operating system integration and &lt;i&gt;jetbrains://&lt;/i&gt; protocol handler support, enabling interaction between your IDE and
+    external developer productivity tools.</description>
+  </plugin>
+  <plugin id="com.intellij.platform.daemon" url="https://raw.githubusercontent.com/des1roer/phpstorm/main/platform-daemon-plugin-263.8311.100-windows-x86_64.zip" version="263.8311.100-windows-x86_64">
+    <idea-version since-build="263.8311" until-build="263.*" />
     <name>JetBrains OS Integration</name>
     <description>Provides operating system integration and &lt;i&gt;jetbrains://&lt;/i&gt; protocol handler support, enabling interaction between your IDE and
     external developer productivity tools.</description>
@@ -987,6 +1440,47 @@ For Mac shortcuts, see &lt;a href="https://www.jetbrains.com/phpstorm/help/keybo
     &lt;p&gt;&lt;b&gt;Requirements:&lt;/b&gt; Python 3.9 or later. Local interpreters only (remote interpreters are not yet supported).&lt;/p&gt;
 
     &lt;a href="https://youtrack.jetbrains.com/issues/PY?q=Subsystem:%20Debugger%20tag:%20debugpy"&gt;Issue tracker&lt;/a&gt;&lt;br&gt;</description>
+  </plugin>
+  <plugin id="intellij.python.dap.plugin" url="https://raw.githubusercontent.com/des1roer/phpstorm/main/python-dap-263.8311.30.zip" version="263.8311.30">
+    <idea-version since-build="263.8311" until-build="263.*" />
+    <name>Python DAP Debugger</name>
+    <description>&lt;p&gt;Adds a Python debugger backend powered by
+    &lt;a href="https://github.com/microsoft/debugpy"&gt;debugpy&lt;/a&gt; and the
+    &lt;a href="https://microsoft.github.io/debug-adapter-protocol/"&gt;Debug Adapter Protocol (DAP)&lt;/a&gt;
+    to all &lt;a href="https://www.jetbrains.com/products/#lang=js&amp;amp;type=ide"&gt;JetBrains IDEs&lt;/a&gt; that support Python.&lt;/p&gt;
+
+    &lt;h3&gt;Key improvements over the default pydevd backend&lt;/h3&gt;
+    &lt;ul&gt;
+      &lt;li&gt;&lt;b&gt;Lower debugging overhead&lt;/b&gt; — especially on Python 3.12+ thanks to PEP 669 monitoring hooks.&lt;/li&gt;
+      &lt;li&gt;&lt;b&gt;More stable connection model&lt;/b&gt; — communicates with the debugger through DAP, reducing hangs and connection-related failures.&lt;/li&gt;
+      &lt;li&gt;&lt;b&gt;Support for all standard run configurations&lt;/b&gt; — Python scripts, pytest, unittest, doctest, nosetest, tox, Trial, and uv.&lt;/li&gt;
+    &lt;/ul&gt;
+
+    &lt;p&gt;After installation, switch to the debugpy backend via the &lt;b&gt;Mode&lt;/b&gt; selector in the Debug tool window toolbar.&lt;/p&gt;
+
+    &lt;p&gt;&lt;b&gt;Requirements:&lt;/b&gt; Python 3.9 or later. Local interpreters only (remote interpreters are not yet supported).&lt;/p&gt;
+
+    &lt;a href="https://youtrack.jetbrains.com/issues/PY?q=Subsystem:%20Debugger%20tag:%20debugpy"&gt;Issue tracker&lt;/a&gt;&lt;br&gt;</description>
+  </plugin>
+  <plugin id="com.intellij.swagger" url="https://raw.githubusercontent.com/des1roer/phpstorm/main/swagger-252.28539.163.zip" version="252.28539.163">
+    <idea-version since-build="252.28539" until-build="252.*" />
+    <name>OpenAPI Specifications</name>
+    <description>&lt;a href="https://www.openapis.org/"&gt;OpenAPI&lt;/a&gt; and Swagger specification files support.
+    &lt;p&gt;
+    &lt;p&gt;
+      Features:
+    &lt;ul&gt;
+      &lt;li&gt;OpenAPI 3, Swagger 2 and AsyncAPI 2 versions.&lt;/li&gt;
+      &lt;li&gt;YAML and JSON file formats.&lt;/li&gt;
+      &lt;li&gt;Validation by JSON Schema.&lt;/li&gt;
+      &lt;li&gt;Navigation, completion, and rename refactoring for URLs.&lt;/li&gt;
+      &lt;li&gt;Code generation with Swagger Codegen and OpenAPI Generator.&lt;/li&gt;
+      &lt;li&gt;Integrated Swagger UI/Redoc previews in the specification editor.&lt;/li&gt;
+      &lt;li&gt;Structural diff action for specifications.&lt;/li&gt;
+      &lt;li&gt;URL completion in the HTTP Client by specifications.&lt;/li&gt;
+      &lt;li&gt;Structure view for OpenAPI files.&lt;/li&gt;
+      &lt;li&gt;Remote specifications via URL or from Swagger Hub.&lt;/li&gt;
+    &lt;/ul&gt;</description>
   </plugin>
   <plugin id="com.intellij.swagger" url="https://raw.githubusercontent.com/des1roer/phpstorm/main/swagger-262.12573.12.zip" version="262.12573.12">
     <idea-version since-build="262.12573" until-build="262.*" />
