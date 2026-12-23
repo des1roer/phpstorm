@@ -18,6 +18,7 @@ https://raw.githubusercontent.com/des1roer/phpstorm/main/updatePlugins.xml
 python3 tools/fetch_updates.py
 python3 tools/gen_update_plugins.py
 git add -A && git commit -m "update plugins" && git push
+cmd /c "git add -A && git commit -m `"update plugins`" && git push"
 ```
 
 `fetch_updates.py` берёт последнюю версию каждого плагина и последнюю совместимую с каждой установленной IDE
